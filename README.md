@@ -43,7 +43,7 @@ const developer = {
   ],
 
   platforms: [
-    "Codeforces → NextLinePlease (Specialist, 1405)",
+    "Codeforces → SuperLallu (Specialist, 1405)",
     "LeetCode   → Let-Me-Cook    (Knight,     1800+)",
     "CodeChef   → Starters 239   (Rank 346 / 12K+)",
   ],
